@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Admin",
+    "key": "VALID-KEY-12345"
+  },
+  {
+    "name": "User777",
+    "key": "X-SHIELD-99"
+  },
+  {
+    "name": "TestUser",
+    "key": "TEST-ACTIVATION-KEY"
+  }
+]
